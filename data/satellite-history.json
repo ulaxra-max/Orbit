@@ -729,8 +729,22 @@
         "oneweb": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ONEWEB&FORMAT=JSON"
       },
       "errors": {}
+    },
+    {
+      "date": "2026-12-11",
+      "counts": {
+        "starlink": 11156,
+        "amazon": 427,
+        "oneweb": 683
+      },
+      "sources": {
+        "starlink": "https://celestrak.org/NORAD/elements/gp.php?GROUP=STARLINK&FORMAT=JSON",
+        "amazon": "https://celestrak.org/NORAD/elements/gp.php?GROUP=KUIPER&FORMAT=JSON",
+        "oneweb": "https://celestrak.org/NORAD/elements/gp.php?GROUP=ONEWEB&FORMAT=JSON"
+      },
+      "errors": {}
     }
   ],
-  "last_checked": "2026-12-09T17:01:40+00:00",
+  "last_checked": "2026-12-11T19:52:02+00:00",
   "source": "https://celestrak.org/NORAD/documentation/gp-data-formats.php"
 }
